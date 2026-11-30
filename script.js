@@ -1,10 +1,11 @@
 // Image manifest is embedded so opening index.html directly (file://) works.
 const MEDIA = {
   "home": [
-    "./assets/images/WebsiteAD1.jpeg",
-     "./assets/images/WebsiteAD2.jpeg",
-     "./assets/images/WebsiteAD3.jpeg",
-     "./assets/images/WebsiteAD4.jpeg"
+    "./assets/images/AD_001.jpeg",
+     "./assets/images/AD_002.jpeg",
+     "./assets/images/AD_003.jpeg",
+     "./assets/images/AD_004.jpeg",
+     "./assets/images/AD_005.jpeg"
   ],
   "press": [
     {
